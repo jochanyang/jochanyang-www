@@ -89,22 +89,6 @@ export default function RootLayout({
         </ThemeProvider>
         {/* 방문 통계 (쿠키 없음, 같은 사이트 /_a/ 로만 전송) */}
         <Script strategy="afterInteractive" src="/_a/t.js" />
-        <Script
-          strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtag/js?id=G-V78LD6JKXV"
-        />
-        <Script
-          id="gtag-init"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-V78LD6JKXV');
-            `,
-          }}
-        />
       </body>
     </html>
   )
