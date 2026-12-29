@@ -6,7 +6,7 @@
 - Geist / Geist Mono 글꼴
 - 라이트/다크/시스템 테마 전환 (`next-themes`, 저장 키 `theme`)
 
-같은 디자인을 [blog.jochanyang.com](https://blog.jochanyang.com)과 [photo.jochanyang.com](https://photo.jochanyang.com)도 함께 씁니다.
+같은 디자인을 [blog.jochanyang.com](https://blog.jochanyang.com)과 [photo.jochanyang.com](https://photo.jochanyang.com), [video.jochanyang.com](https://video.jochanyang.com)도 함께 씁니다.
 
 ## 명령어
 

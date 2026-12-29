@@ -48,6 +48,7 @@ const jsonLd = {
         'https://github.com/jochanyang',
         'https://blog.jochanyang.com/',
         'https://photo.jochanyang.com/',
+        'https://video.jochanyang.com/',
         'https://www.youtube.com/@jochanyang',
         'https://www.instagram.com/chanyang.jo',
       ],
