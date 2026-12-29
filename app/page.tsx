@@ -12,6 +12,15 @@ import { ThemeToggle } from "@/components/theme-toggle";
 // 공개 첫 화면 (www.jochanyang.com)
 //  - 외부에 공개해도 되는 링크만 둔다. 서버 내부 서비스·관리 도구 주소는 넣지 않는다.
 //  - 이미지·폰트는 웹 서버가 허용한 경로(첫 화면·_next/static·아이콘)에 있는 것만 쓴다.
+
+// 사이트 전환 줄 항목 (blog·photo·video 머리글 위 줄과 같은 순서·이름)
+const familySites = [
+  { key: "home", label: "Home", href: "/" },
+  { key: "blog", label: "Blog", href: "https://blog.jochanyang.com/" },
+  { key: "photo", label: "Photo", href: "https://photo.jochanyang.com/" },
+  { key: "video", label: "Video", href: "https://video.jochanyang.com/" },
+];
+
 const sections = [
   {
     label: "Code & Writing",
@@ -82,7 +91,28 @@ export default function Home() {
       <div aria-hidden className="bg-glow" />
       <div aria-hidden className="bg-dots" />
 
-      <div className="absolute right-5 top-5 z-10 md:right-8 md:top-8">
+      {/* 사이트 전환 줄 (www·blog·photo·video 공통 모양, 같은 탭 이동) */}
+      <nav
+        aria-label="jochanyang.com 사이트"
+        className="absolute inset-x-0 top-0 z-10 border-b border-border px-5 font-mono text-[11px] uppercase tracking-[0.16em] md:px-8"
+      >
+        <div className="mx-auto flex h-[30px] w-full max-w-3xl items-center gap-0.5 overflow-x-auto [scrollbar-width:none]">
+          {familySites.map((f) => (
+            <a
+              key={f.key}
+              href={f.href}
+              aria-current={f.key === "home" ? "true" : undefined}
+              className={`shrink-0 rounded-full px-[9px] py-[3px] transition-colors ${
+                f.key === "home" ? "bg-muted font-medium text-foreground" : "text-subtle hover:text-foreground"
+              }`}
+            >
+              {f.label}
+            </a>
+          ))}
+        </div>
+      </nav>
+
+      <div className="absolute right-5 top-11 z-10 md:right-8 md:top-12">
         <ThemeToggle />
       </div>
 
