@@ -4,6 +4,7 @@ import {
   Instagram,
   Youtube,
   Camera,
+  Clapperboard,
 } from "lucide-react";
 import { ServiceCard } from "@/components/service-card";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -53,6 +54,14 @@ const sections = [
         accent: "245 158 11",
       },
       {
+        title: "Video",
+        description: "영상 모아 보기",
+        icon: <Clapperboard className="h-5 w-5" />,
+        href: "https://video.jochanyang.com",
+        handle: "video.jochanyang.com",
+        accent: "139 92 246",
+      },
+      {
         title: "Instagram",
         description: "일상 기록",
         icon: <Instagram className="h-5 w-5" />,
@@ -97,7 +106,7 @@ export default function Home() {
               조찬양
             </h1>
             <p className="mt-3 text-[15px] text-muted-foreground">
-              블로그, 사진, 그리고 코드 기록들.
+              블로그, 사진, 영상, 그리고 코드 기록들.
             </p>
           </div>
         </header>
