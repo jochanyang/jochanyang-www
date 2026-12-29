@@ -2,7 +2,6 @@ import {
   Github,
   BookOpen,
   Instagram,
-  Youtube,
   Camera,
   Clapperboard,
 } from "lucide-react";
@@ -46,14 +45,6 @@ const sections = [
   {
     label: "Media",
     links: [
-      {
-        title: "YouTube",
-        description: "영상 기록",
-        icon: <Youtube className="h-5 w-5" />,
-        href: "https://www.youtube.com/@jochanyang",
-        handle: "youtube.com/@jochanyang",
-        accent: "255 59 59",
-      },
       {
         title: "Photo",
         description: "사진 기록",
