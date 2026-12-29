@@ -82,12 +82,12 @@ export default function Home() {
       <div aria-hidden className="bg-glow" />
       <div aria-hidden className="bg-dots" />
 
-      {/* 사이트 전환 줄 (www·blog·photo·video 공통 모양, 같은 탭 이동) */}
+      {/* 사이트 전환 줄 (www·blog·photo·video 공통 모양·너비: 최대 1360px, 좌우 24px / 640px 미만 12px) */}
       <nav
         aria-label="jochanyang.com 사이트"
-        className="absolute inset-x-0 top-0 z-10 border-b border-border px-5 font-mono text-[11px] uppercase tracking-[0.16em] md:px-8"
+        className="absolute inset-x-0 top-0 z-10 border-b border-border font-mono text-[11px] uppercase tracking-[0.16em] md:px-8"
       >
-        <div className="mx-auto flex h-[30px] w-full max-w-3xl items-center gap-0.5 overflow-x-auto [scrollbar-width:none]">
+        <div className="mx-auto flex h-[30px] w-full max-w-[1360px] items-center gap-0.5 overflow-x-auto px-3 sm:px-6 [scrollbar-width:none]">
           {familySites.map((f) => (
             <a
               key={f.key}
