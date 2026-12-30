@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 
 const SITE_URL = 'https://www.jochanyang.com'
 const TITLE = '조찬양'
-const DESCRIPTION = '개발자 조찬양의 블로그, 사진, GitHub로 이어지는 입구'
+const DESCRIPTION = '개발자 조찬양의 블로그·사진·영상과 GitHub를 한곳에서'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
