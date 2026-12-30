@@ -10,6 +10,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 // 공개 첫 화면 (www.jochanyang.com)
 //  - 외부에 공개해도 되는 링크만 둔다. 서버 내부 서비스·관리 도구 주소는 넣지 않는다.
 //  - 이미지·폰트는 웹 서버가 허용한 경로(첫 화면·_next/static·아이콘)에 있는 것만 쓴다.
+//    예외: 카드의 최근 게시물(/recent/*.json)과 그 photo·video 섬네일 (웹 서버 www 설정·CSP 에 허용)
 
 // 사이트 전환 줄 항목 (blog·photo·video 머리글 위 줄과 같은 순서·이름)
 const familySites = [
@@ -43,6 +44,7 @@ const sections = [
         href: "https://blog.jochanyang.com/?v=2",
         handle: "blog.jochanyang.com",
         accent: "56 189 248",
+        recent: "blog" as const,
       },
       {
         title: "Photo",
@@ -51,6 +53,7 @@ const sections = [
         href: "https://photo.jochanyang.com",
         handle: "photo.jochanyang.com",
         accent: "245 158 11",
+        recent: "photo" as const,
       },
       {
         title: "Video",
@@ -59,6 +62,7 @@ const sections = [
         href: "https://video.jochanyang.com",
         handle: "video.jochanyang.com",
         accent: "139 92 246",
+        recent: "video" as const,
       },
     ],
   },
