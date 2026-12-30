@@ -80,7 +80,7 @@ export default function Home() {
       {/* 사이트 전환 줄 (www·blog·photo·video 공통 모양·너비: 최대 1360px, 좌우 24px / 640px 미만 12px) */}
       <nav
         aria-label="jochanyang.com 사이트"
-        className="relative z-10 border-b border-border font-mono text-[11px] uppercase tracking-[0.16em]"
+        className="relative z-10 border-b border-border font-mono text-[11px] leading-[1.6] uppercase tracking-[0.16em]"
       >
         <div className="mx-auto flex h-[30px] w-full max-w-[1360px] items-center gap-0.5 overflow-x-auto px-3 sm:px-6 [scrollbar-width:none]">
           {familySites.map((f) => (
@@ -100,8 +100,8 @@ export default function Home() {
 
       {/* 본문: blog·photo 와 같은 폭 (최대 1360px, 좌우 24px / 640px 미만 12px) */}
       <main className="relative mx-auto w-full max-w-[1360px] px-3 py-10 sm:px-6 md:py-14">
-        {/* 테마 전환: 머리글 줄을 없애(아래 프로필과 아이콘·이름이 겹쳐서) 본문 오른쪽 위에 둔다 */}
-        <div className="absolute right-3 top-4 z-10 sm:right-6">
+        {/* 테마 전환: 머리글 줄을 없애(아래 프로필과 아이콘·이름이 겹쳐서) 본문 오른쪽 위에 둔다. 높이는 blog·photo·video 머리글의 테마 버튼과 같은 자리 */}
+        <div className="absolute right-3 top-[14px] z-10 sm:right-6">
           <ThemeToggle />
         </div>
         <section className="reveal mb-12 flex flex-col items-start gap-6 sm:flex-row sm:items-center">
