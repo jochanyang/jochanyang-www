@@ -94,23 +94,12 @@ export default function Home() {
         </div>
       </nav>
 
-      {/* 헤더: blog·photo·video 와 같은 모양 (높이 64px, 반투명 + 흐림, 위에 고정) */}
-      <header className="sticky top-0 z-30 border-b border-border bg-background/75 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between gap-3 px-3 sm:px-6">
-          <a href="/" className="group flex min-w-0 items-center gap-2.5" aria-label="조찬양">
-            <span className="avatar-ring shrink-0">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/profile_white-180x180.png" alt="" width={28} height={28} className="h-7 w-7 rounded-full bg-white object-cover" />
-            </span>
-            <span className="truncate text-[15px] font-semibold tracking-tight text-foreground">조찬양</span>
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-subtle transition-colors group-hover:text-muted-foreground">Home</span>
-          </a>
-          <ThemeToggle />
-        </div>
-      </header>
-
       {/* 본문: blog·photo 와 같은 폭 (최대 1360px, 좌우 24px / 640px 미만 12px) */}
       <main className="relative mx-auto w-full max-w-[1360px] px-3 py-10 sm:px-6 md:py-14">
+        {/* 테마 전환: 머리글 줄을 없애(아래 프로필과 아이콘·이름이 겹쳐서) 본문 오른쪽 위에 둔다 */}
+        <div className="absolute right-3 top-4 z-10 sm:right-6">
+          <ThemeToggle />
+        </div>
         <section className="reveal mb-12 flex flex-col items-start gap-6 sm:flex-row sm:items-center">
           <div className="avatar-ring shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
