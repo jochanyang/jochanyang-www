@@ -55,7 +55,7 @@ const sections = [
       },
       {
         title: "Video",
-        description: "영상 모아 보기",
+        description: "영상 기록",
         icon: <Clapperboard className="h-5 w-5" />,
         href: "https://video.jochanyang.com",
         handle: "video.jochanyang.com",
