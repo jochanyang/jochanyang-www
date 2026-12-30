@@ -1,7 +1,6 @@
 import {
   Github,
   BookOpen,
-  Instagram,
   Camera,
   Clapperboard,
 } from "lucide-react";
@@ -22,7 +21,7 @@ const familySites = [
 
 const sections = [
   {
-    label: "Code & Writing",
+    label: "Code",
     links: [
       {
         title: "GitHub",
@@ -32,6 +31,11 @@ const sections = [
         handle: "github.com/jochanyang",
         accent: "129 140 248",
       },
+    ],
+  },
+  {
+    label: "Media",
+    links: [
       {
         title: "Blog",
         description: "일상 기록, 작업 메모 아카이브",
@@ -40,11 +44,6 @@ const sections = [
         handle: "blog.jochanyang.com",
         accent: "56 189 248",
       },
-    ],
-  },
-  {
-    label: "Media",
-    links: [
       {
         title: "Photo",
         description: "사진 기록",
@@ -60,14 +59,6 @@ const sections = [
         href: "https://video.jochanyang.com",
         handle: "video.jochanyang.com",
         accent: "139 92 246",
-      },
-      {
-        title: "Instagram",
-        description: "일상 기록",
-        icon: <Instagram className="h-5 w-5" />,
-        href: "https://www.instagram.com/chanyang.jo",
-        handle: "@chanyang.jo",
-        accent: "225 48 108",
       },
     ],
   },
