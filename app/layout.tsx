@@ -8,7 +8,7 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
 
 const SITE_URL = 'https://www.jochanyang.com'
-const TITLE = '개발자 조찬양 💻'
+const TITLE = '조찬양'
 const DESCRIPTION = '개발자 조찬양의 블로그, 사진, GitHub로 이어지는 입구'
 
 export const metadata: Metadata = {
