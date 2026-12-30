@@ -208,6 +208,10 @@
   background: radial-gradient(140% 120% at 0% 0%, rgb(var(--c) / 0.18), transparent 60%);
   transition: opacity 0.35s;
 }
+/* 최근 게시물이 붙은 카드: 내용을 위에서부터 (같은 줄 카드 높이가 달라도 제목 위치가 맞게) */
+.link-card-top {
+  justify-content: flex-start;
+}
 .link-card > * {
   position: relative;
   z-index: 1;
