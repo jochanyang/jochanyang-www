@@ -77,7 +77,7 @@ export default function Home() {
   let order = 0;
 
   return (
-    <main className="relative flex min-h-screen items-center overflow-hidden px-5 py-16 md:px-8">
+    <div className="relative min-h-screen overflow-hidden pb-[calc(var(--footer-h)+40px)]">
       {/* 배경: 은은한 빛 + 점 격자 */}
       <div aria-hidden className="bg-glow" />
       <div aria-hidden className="bg-dots" />
@@ -85,7 +85,7 @@ export default function Home() {
       {/* 사이트 전환 줄 (www·blog·photo·video 공통 모양·너비: 최대 1360px, 좌우 24px / 640px 미만 12px) */}
       <nav
         aria-label="jochanyang.com 사이트"
-        className="absolute inset-x-0 top-0 z-10 border-b border-border font-mono text-[11px] uppercase tracking-[0.16em] md:px-8"
+        className="relative z-10 border-b border-border font-mono text-[11px] uppercase tracking-[0.16em]"
       >
         <div className="mx-auto flex h-[30px] w-full max-w-[1360px] items-center gap-0.5 overflow-x-auto px-3 sm:px-6 [scrollbar-width:none]">
           {familySites.map((f) => (
@@ -103,12 +103,24 @@ export default function Home() {
         </div>
       </nav>
 
-      <div className="absolute right-5 top-11 z-10 md:right-8 md:top-12">
-        <ThemeToggle />
-      </div>
+      {/* 헤더: blog·photo·video 와 같은 모양 (높이 64px, 반투명 + 흐림, 위에 고정) */}
+      <header className="sticky top-0 z-30 border-b border-border bg-background/75 backdrop-blur-md">
+        <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between gap-3 px-3 sm:px-6">
+          <a href="/" className="group flex min-w-0 items-center gap-2.5" aria-label="조찬양">
+            <span className="avatar-ring shrink-0">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/profile_white-180x180.png" alt="" width={28} height={28} className="h-7 w-7 rounded-full bg-white object-cover" />
+            </span>
+            <span className="truncate text-[15px] font-semibold tracking-tight text-foreground">조찬양</span>
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-subtle transition-colors group-hover:text-muted-foreground">Home</span>
+          </a>
+          <ThemeToggle />
+        </div>
+      </header>
 
-      <div className="relative mx-auto w-full max-w-3xl">
-        <header className="reveal mb-14 flex flex-col items-start gap-6 sm:flex-row sm:items-center">
+      {/* 본문: blog·photo 와 같은 폭 (최대 1360px, 좌우 24px / 640px 미만 12px) */}
+      <main className="relative mx-auto w-full max-w-[1360px] px-3 py-10 sm:px-6 md:py-14">
+        <section className="reveal mb-12 flex flex-col items-start gap-6 sm:flex-row sm:items-center">
           <div className="avatar-ring shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -130,7 +142,7 @@ export default function Home() {
               블로그, 사진, 영상, 그리고 코드 기록들.
             </p>
           </div>
-        </header>
+        </section>
 
         <div className="space-y-10">
           {sections.map((s) => (
@@ -156,12 +168,15 @@ export default function Home() {
             </section>
           ))}
         </div>
+      </main>
 
-        <footer className="reveal mt-20 flex items-center justify-between border-t border-border pt-6 font-mono text-xs text-subtle" style={{ animationDelay: "700ms" }}>
-          <span>© {new Date().getFullYear()} JOCHANYANG</span>
-          <span>jochanyang.com</span>
-        </footer>
-      </div>
-    </main>
+      {/* 푸터: blog·photo·video 와 같은 모양, 화면 아래에 고정 (반투명 75% + 흐림) */}
+      <footer className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/75 pb-[env(safe-area-inset-bottom)] backdrop-blur-md">
+        <div className="mx-auto flex h-[var(--footer-h)] max-w-[1360px] items-center justify-between gap-3 px-3 font-mono text-[11px] text-subtle sm:px-6 sm:text-xs">
+          <p className="truncate">© {new Date().getFullYear()} JOCHANYANG</p>
+          <span className="shrink-0">jochanyang.com</span>
+        </div>
+      </footer>
+    </div>
   );
 }

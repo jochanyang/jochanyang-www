@@ -154,6 +154,8 @@
 
 
 /* 배경 빛 */
+:root { --footer-h: 44px; }
+
 .bg-glow {
   position: absolute;
   inset: 0;
